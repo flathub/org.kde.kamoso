@@ -13,8 +13,7 @@
         "--filesystem=xdg-videos",
         "--share=ipc",
         "--socket=wayland",
-        "--socket=fallback-x11",
-        "--env=GST_PLUGIN_SYSTEM_PATH=/app/lib/gstreamer-1.0/:/usr/lib/gstreamer-1.0/"
+        "--socket=fallback-x11"
     ],
     "cleanup": [
         "/share/doc"
